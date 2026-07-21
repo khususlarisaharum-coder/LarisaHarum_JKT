@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -8,87 +8,209 @@ const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
 });
 
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://larisastore.com"),
+
+  metadataBase: new URL(
+    "https://larisaharum-jkt.netlify.app"
+  ),
+
 
   title: {
-    default: "Larisa Store | Parfum & Buhur Premium Indonesia",
-    template: "%s | Larisa Store",
+    default:
+      "Larisa Store | Parfum Premium & Buhur Elegan Indonesia",
+
+    template:
+      "%s | Larisa Store",
   },
 
+
   description:
-    "Larisa Store menyediakan parfum premium dan buhur berkualitas dengan aroma elegan, tahan lama, serta melayani pemesanan melalui WhatsApp.",
+    "Larisa Store menyediakan parfum premium, parfum tahan lama, dan buhur berkualitas dengan aroma elegan. Pesan parfum original dan custom aroma melalui WhatsApp.",
+
 
   keywords: [
+
     "Larisa Store",
-    "Parfum Premium Indonesia",
+
+    "Parfum Premium",
+
     "Parfum Tahan Lama",
+
     "Parfum Original",
-    "Buhur Premium",
-    "Buhur Arab",
-    "Toko Parfum Online",
-    "Custom Aroma Parfum",
+
     "Parfum Jakarta",
+
+    "Toko Parfum Online",
+
+    "Buhur Premium",
+
+    "Buhur Arab",
+
+    "Custom Aroma Parfum",
+
     "Parfum Elegan",
+
+    "Beli Parfum Online",
+
+    "Parfum Wanita",
+
+    "Parfum Pria",
+
   ],
+
 
   authors: [
     {
-      name: "Larisa Store",
+      name:
+        "Larisa Store",
     },
   ],
 
-  creator: "Larisa Store",
 
-  publisher: "Larisa Store",
+  creator:
+    "Larisa Store",
+
+
+  publisher:
+    "Larisa Store",
+
+
+
+  verification: {
+
+    google:
+      "sInVBzeBrNXUOrBNSxsXzTZDSSVoj3RlnzqPzTYIluM",
+
+  },
+
+
 
   robots: {
-    index: true,
-    follow: true,
+
+    index:
+      true,
+
+    follow:
+      true,
+
+
+    googleBot: {
+
+      index:
+        true,
+
+      follow:
+        true,
+
+      "max-image-preview":
+        "large",
+
+      "max-snippet":
+        -1,
+
+    },
+
   },
+
+
 
   openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: "https://larisastore.com",
-    siteName: "Larisa Store",
+
+    type:
+      "website",
+
+
+    locale:
+      "id_ID",
+
+
+    url:
+      "https://larisaharum-jkt.netlify.app",
+
+
+    siteName:
+      "Larisa Store",
+
 
     title:
-      "Larisa Store | Parfum & Buhur Premium Indonesia",
+      "Larisa Store | Parfum Premium & Buhur Elegan",
+
 
     description:
-      "Temukan parfum dan buhur premium dengan aroma elegan, berkualitas, dan tahan lama hanya di Larisa Store.",
+      "Temukan koleksi parfum premium dan buhur berkualitas dengan aroma elegan, tahan lama, dan harga terbaik.",
+
 
     images: [
+
       {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Larisa Store Parfum & Buhur Premium",
+
+        url:
+          "/og-image.jpg",
+
+        width:
+          1200,
+
+        height:
+          630,
+
+        alt:
+          "Larisa Store Parfum Premium",
+
       },
+
     ],
+
   },
+
+
 
   twitter: {
-    card: "summary_large_image",
+
+    card:
+      "summary_large_image",
+
 
     title:
-      "Larisa Store | Parfum & Buhur Premium Indonesia",
+      "Larisa Store | Parfum Premium & Buhur Elegan",
+
 
     description:
-      "Parfum premium dan buhur berkualitas dengan aroma elegan dari Larisa Store.",
+      "Parfum premium dan buhur berkualitas dari Larisa Store.",
 
-    images: [
-      "/og-image.jpg",
-    ],
+
+    images:
+      [
+        "/og-image.jpg",
+      ],
+
   },
 
-  category: "E-commerce",
+
 
   alternates: {
-    canonical: "https://larisastore.com",
+
+    canonical:
+      "https://larisaharum-jkt.netlify.app",
+
   },
+
+
 };
+
+
+
+export const viewport: Viewport = {
+
+  width:
+    "device-width",
+
+  initialScale:
+    1,
+
+};
+
+
 
 
 export default function RootLayout({
@@ -97,19 +219,124 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
 
+
+  const jsonLd = {
+
+    "@context":
+      "https://schema.org",
+
+
+    "@type":
+      "Store",
+
+
+    name:
+      "Larisa Store",
+
+
+    description:
+      "Toko parfum premium dan buhur berkualitas dengan aroma elegan dan tahan lama.",
+
+
+    url:
+      "https://larisaharum-jkt.netlify.app",
+
+
+    logo:
+      "https://larisaharum-jkt.netlify.app/icon.png",
+
+
+    image:
+      "https://larisaharum-jkt.netlify.app/og-image.jpg",
+
+
+    priceRange:
+      "Rp50.000 - Rp150.000",
+
+
+    brand: {
+
+      "@type":
+        "Brand",
+
+      name:
+        "Larisa Store",
+
+    },
+
+
+    sameAs: [
+
+      "https://www.instagram.com/larisa_harum",
+
+    ],
+
+
+    address: {
+
+      "@type":
+        "PostalAddress",
+
+      addressCountry:
+        "Indonesia",
+
+    },
+
+
+    contactPoint: {
+
+      "@type":
+        "ContactPoint",
+
+      contactType:
+        "customer service",
+
+      availableLanguage:
+        "Indonesian",
+
+    },
+
+  };
+
+
+
   return (
+
     <html
       lang="id"
       className={plusJakarta.variable}
       suppressHydrationWarning
     >
 
-      <body className="min-h-screen bg-gray-50 font-sans antialiased text-gray-900">
+
+      <body
+        className="
+          min-h-screen
+          bg-gray-50
+          font-sans
+          antialiased
+          text-gray-900
+        "
+      >
+
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html:
+              JSON.stringify(jsonLd),
+          }}
+        />
+
 
         {children}
 
+
       </body>
 
+
     </html>
+
   );
+
 }

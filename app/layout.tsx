@@ -86,6 +86,21 @@ export const metadata: Metadata = {
 
 
 
+  icons: {
+
+    icon:
+      "/favicon.png",
+
+    shortcut:
+      "/favicon.png",
+
+    apple:
+      "/favicon.png",
+
+  },
+
+
+
   robots: {
 
     index:
@@ -111,7 +126,7 @@ export const metadata: Metadata = {
 
     },
 
-  },
+  }, 
 
 
 
@@ -161,7 +176,7 @@ export const metadata: Metadata = {
 
     ],
 
-  },
+  }, 
 
 
 
@@ -195,7 +210,6 @@ export const metadata: Metadata = {
 
   },
 
-
 };
 
 
@@ -209,6 +223,7 @@ export const viewport: Viewport = {
     1,
 
 };
+
 
 
 
@@ -243,7 +258,7 @@ export default function RootLayout({
 
 
     logo:
-      "https://larisaharum-jkt.netlify.app/icon.png",
+      "https://larisaharum-jkt.netlify.app/favicon.png",
 
 
     image:

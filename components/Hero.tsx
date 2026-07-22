@@ -82,7 +82,7 @@ export default function Hero() {
           <div className="absolute left-1/2 top-1/2 -z-10 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-emerald-100 blur-3xl sm:h-80 sm:w-80" />
 
           <Image
-            src="/hero.jpg"
+            src="/masbir.jpg"
             alt="Parfum dan Buhur Premium Larisa Store"
             width={600}
             height={700}

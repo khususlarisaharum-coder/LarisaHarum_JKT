@@ -51,7 +51,7 @@ export default function Navbar() {
 
           <div>
             <span className="block text-lg font-bold text-gray-900 md:text-xl">
-              Larisa Store
+              Larisa Harum Store
             </span>
 
             <p className="text-xs text-gray-500 md:text-sm">

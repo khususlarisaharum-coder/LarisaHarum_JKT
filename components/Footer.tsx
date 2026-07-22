@@ -12,7 +12,7 @@ export default function Footer() {
               href="/"
               className="inline-block text-2xl font-bold text-white transition hover:text-emerald-400"
             >
-              Larisa Store
+              Larisa Harum 
             </Link>
 
             <p className="mt-5 leading-8 text-gray-400">
@@ -144,7 +144,7 @@ export default function Footer() {
         <div className="mt-14 border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
 
           <p>
-            © {new Date().getFullYear()} Larisa Store. All Rights Reserved.
+            © {new Date().getFullYear()} Larisa Harum. All Rights Reserved.
           </p>
 
 

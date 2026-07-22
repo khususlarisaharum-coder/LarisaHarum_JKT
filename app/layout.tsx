@@ -32,29 +32,17 @@ export const metadata: Metadata = {
   keywords: [
 
     "Larisa Store",
-
     "Parfum Premium",
-
     "Parfum Tahan Lama",
-
     "Parfum Original",
-
     "Parfum Jakarta",
-
     "Toko Parfum Online",
-
     "Buhur Premium",
-
     "Buhur Arab",
-
     "Custom Aroma Parfum",
-
     "Parfum Elegan",
-
     "Beli Parfum Online",
-
     "Parfum Wanita",
-
     "Parfum Pria",
 
   ],
@@ -62,8 +50,7 @@ export const metadata: Metadata = {
 
   authors: [
     {
-      name:
-        "Larisa Store",
+      name: "Larisa Store",
     },
   ],
 
@@ -76,73 +63,36 @@ export const metadata: Metadata = {
     "Larisa Store",
 
 
-
-  verification: {
-
-    google:
-      "sInVBzeBrNXUOrBNSxsXzTZDSSVoj3RlnzqPzTYIluM",
-
-  },
-
-
-
-  icons: {
-
-    icon:
-      "/favicon.png",
-
-    shortcut:
-      "/favicon.png",
-
-    apple:
-      "/favicon.png",
-
-  },
-
-
-
   robots: {
 
-    index:
-      true,
+    index: true,
 
-    follow:
-      true,
+    follow: true,
 
 
     googleBot: {
 
-      index:
-        true,
+      index: true,
 
-      follow:
-        true,
+      follow: true,
 
-      "max-image-preview":
-        "large",
+      "max-image-preview": "large",
 
-      "max-snippet":
-        -1,
+      "max-snippet": -1,
 
     },
 
-  }, 
-
+  },
 
 
   openGraph: {
 
-    type:
-      "website",
+    type: "website",
 
-
-    locale:
-      "id_ID",
-
+    locale: "id_ID",
 
     url:
       "https://larisaharum-jkt.netlify.app",
-
 
     siteName:
       "Larisa Store",
@@ -160,14 +110,11 @@ export const metadata: Metadata = {
 
       {
 
-        url:
-          "/og-image.jpg",
+        url: "/og-image.jpg",
 
-        width:
-          1200,
+        width: 1200,
 
-        height:
-          630,
+        height: 630,
 
         alt:
           "Larisa Store Parfum Premium",
@@ -176,8 +123,7 @@ export const metadata: Metadata = {
 
     ],
 
-  }, 
-
+  },
 
 
   twitter: {
@@ -202,7 +148,6 @@ export const metadata: Metadata = {
   },
 
 
-
   alternates: {
 
     canonical:
@@ -223,8 +168,6 @@ export const viewport: Viewport = {
     1,
 
 };
-
-
 
 
 
@@ -258,7 +201,7 @@ export default function RootLayout({
 
 
     logo:
-      "https://larisaharum-jkt.netlify.app/favicon.png",
+      "https://larisaharum-jkt.netlify.app/icon.png",
 
 
     image:
@@ -314,7 +257,6 @@ export default function RootLayout({
   };
 
 
-
   return (
 
     <html
@@ -322,7 +264,6 @@ export default function RootLayout({
       className={plusJakarta.variable}
       suppressHydrationWarning
     >
-
 
       <body
         className="
@@ -333,7 +274,6 @@ export default function RootLayout({
           text-gray-900
         "
       >
-
 
         <script
           type="application/ld+json"
@@ -348,7 +288,6 @@ export default function RootLayout({
 
 
       </body>
-
 
     </html>
 

@@ -9,7 +9,7 @@ export default function Hero() {
         {/* Left Content */}
         <div className="min-w-0">
           <span className="inline-flex rounded-full bg-emerald-100 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 sm:text-sm">
-            Larisa Harum Store
+            Larisa Harum 
           </span>
 
           <h1 className="mt-6 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl md:text-5xl lg:text-6xl">

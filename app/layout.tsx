@@ -30,7 +30,6 @@ export const metadata: Metadata = {
 
 
   keywords: [
-
     "Larisa Store",
     "Parfum Premium",
     "Parfum Tahan Lama",
@@ -44,7 +43,6 @@ export const metadata: Metadata = {
     "Beli Parfum Online",
     "Parfum Wanita",
     "Parfum Pria",
-
   ],
 
 
@@ -107,20 +105,12 @@ export const metadata: Metadata = {
 
 
     images: [
-
       {
-
         url: "/og-image.jpg",
-
         width: 1200,
-
         height: 630,
-
-        alt:
-          "Larisa Store Parfum Premium",
-
+        alt: "Larisa Store Parfum Premium",
       },
-
     ],
 
   },
@@ -257,6 +247,7 @@ export default function RootLayout({
   };
 
 
+
   return (
 
     <html
@@ -264,6 +255,16 @@ export default function RootLayout({
       className={plusJakarta.variable}
       suppressHydrationWarning
     >
+
+      <head>
+
+        <meta
+          name="google-site-verification"
+          content="sInVBzeBrNXUOrBNSxsXzTZDSSVoj3RlnzqPzTYIluM"
+        />
+
+      </head>
+
 
       <body
         className="
@@ -274,6 +275,7 @@ export default function RootLayout({
           text-gray-900
         "
       >
+
 
         <script
           type="application/ld+json"
@@ -288,6 +290,7 @@ export default function RootLayout({
 
 
       </body>
+
 
     </html>
 
